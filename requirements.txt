@@ -5,3 +5,4 @@ pandas
 lxml
 pytz
 requests
+python-telegram-bot==20.7
